@@ -1,0 +1,15 @@
+# Build output
+build/
+out/
+.vs/
+*.vcxproj.user
+
+# Local snapshots of shipped bundles
+releases/
+
+# The VST3 SDK is placed/linked locally, never tracked
+external/vst3sdk/
+
+# Crash dumps and logs
+*.dmp
+*.log
