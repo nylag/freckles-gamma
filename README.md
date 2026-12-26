@@ -1,3 +1,4 @@
+<img width="1320" height="910" alt="Freckles Gamma" src="https://github.com/user-attachments/assets/96e36901-d9ff-40d4-b1b6-2d515d52826d" />
 # Freckles Gamma
 
 Freckles Gamma is a Windows x64 VST3 audio effect built with the Steinberg VST3 SDK
