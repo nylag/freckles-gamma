@@ -1,0 +1,44 @@
+{
+  "Name": "Freckles Gamma",
+  "Version": "1.0.0",
+  "Factory Info": {
+    "Vendor": "Freckulator Audio",
+    "URL": "https://example.com/freckulator",
+    "E-Mail": "mailto:audio@example.com",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "D4B27A61E85C4F309A7D1B4263F0C518",
+      "Category": "Audio Module Class",
+      "Name": "Freckles Gamma",
+      "Vendor": "Freckulator Audio",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.8.1",
+      "Sub Categories": [
+        "Fx",
+        "Delay",
+      ],
+      "Class Flags": 1,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "D4B27A62E85C4F309A7D1B4263F0C519",
+      "Category": "Component Controller Class",
+      "Name": "Freckles Gamma Controller",
+      "Vendor": "Freckulator Audio",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.8.1",
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}
